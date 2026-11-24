@@ -13,4 +13,4 @@ picture = [
 
 # AI pomoc
 for row in picture:
-    print("".join("██" if pixel == "1" else "  " for pixel in row))     
+    print("".join("██" if pixel == "1" else "  " for pixel in row))   
