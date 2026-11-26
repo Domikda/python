@@ -1,5 +1,6 @@
 import random
 
+
 # Proměnné (ingredience)
 jidlo_1 = "rohlík se šunkou"
 jidlo_2 = "jablko"
