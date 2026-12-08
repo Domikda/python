@@ -1,0 +1,6 @@
+Jmeno = input("Zadej své jméno: ")
+Prijmeni = input("Zadej své příjmení: ")
+Vek = input("Kolik je ti let? ")
+print(f"Ahoj {Jmeno} {Prijmeni}, vítej v programu!")
+Auto = input("Jaké auto máš? ")
+print(f"{Jmeno} {Prijmeni}, máš tedy {Vek} let a pěkné auto {Auto}.")
